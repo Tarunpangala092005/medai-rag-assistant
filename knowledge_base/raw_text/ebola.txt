@@ -1,0 +1,101 @@
+TITLE: Ebola
+SOURCE_URL: https://www.webmd.com/a-to-z-guides/ebola-fever-virus-infection
+
+How Do You Get Ebola?
+How Is Ebola Diagnosed?
+Â Ebola Virus Vaccine
+How Can You Prevent Ebola?
+Ebola in the United States
+Ebola virus disease is a rare but often deadly condition that causes fever, body aches, diarrhea, and sometimes bleeding inside and outside the body. It's caused by viruses commonly called Ebola viruses.Â
+As these viruses spread through the body, they damage the immune system and organs. Ultimately, they cause levels of blood-clotting cells to drop. This can lead to severe, uncontrollable bleeding.
+The disease was known as Ebola hemorrhagic fever but is now referred to as Ebola disease or Ebola virus disease (EVD).Â
+While Ebola outbreaks have had death rates ranging from 25% to 90%, the average death rate is about 50%.
+Ebola virus is actually a group of viruses, known as orthoebolaviruses.
+These viruses first appeared in humans during two 1976 outbreaks in Africa, but they likely have existed for a very long time. Ebola gets its name from the Ebola River, which is near one of the villages in the Democratic Republic of Congo where the disease first appeared.Â
+The viruses are found mostly in sub-Saharan Africa. They are thought to live mostly in fruit bats, which seem to live with the Ebola viruses without getting sick. But they can spread to other animals and humans, who do get sick from them. It's not clear why Ebola disease showed up in humans when it did.
+There are four species of orthoebolaviruses that cause Ebola disease in people. They are named for the places they were found :
+Ebola virus ( Orthoebolavirus zairense ), which is the most common cause of outbreaks
+Sudan virus ( Orthoebolavirus sudanense )Â
+TaÃ¯ Forest virus ( Orthoebolavirus taiense )Â
+Bundibugyo virus ( Orthoebolavirus bundibugyoense )
+Scientists have found two other species of orthoebolaviruses:
+Reston virus ( Orthoebolavirus restonense ), which can cause illness in nonhuman primates and pigs
+Bombali virus ( Orthoebolavirus bombaliense ), found in bats, but not known to cause illness in animals or people
+How Do You Get Ebola?
+Ebola isnât as contagious as more common viruses like colds, influenza , or measles . You can't get it by breathing the air. Instead, outbreaks start when it infects people who come in contact with the blood, secretions, or organs of an infected animal, like a monkey, chimp, or fruit bat. It's possible for this to happen when someone prepares or eats an infected animal.
+Once inside one person, Ebola viruses can move from person to person through infected body fluids. Those who care for a sick person or bury someone who has died from the disease can get it if they come in contact with blood and other body fluids, either directly or through contaminated objects.
+The virus can get in through breaks in your skin or through your eyes, nose, or mouth.Â
+Ebola can spread through:
+People who recover from Ebola may still be able to pass on the virus â through sex and breastfeeding, for example â as long as the virus remains in their bodies. Ebola can be present in breast milk and semen, even after recovery.Â
+Other ways to get Ebola include touching contaminated needles, clothing, bedding, or medical equipment. There's no evidence that mosquitoes or other insects can spread it.
+Youâre most likely to get Ebola if you come in physical contact with infected blood or body fluids of someone who has it. Generally, your risk of getting it isnât high if youâre simply traveling to a country with an Ebola outbreak. But you should avoid going to the area or areas with an active outbreak unless you have a crucial health care or support role there.
+Most infections happen in communities where outbreaks are active and in health care facilities where people from those communities go for help. The risk is highest if youâre a:
+Caregiver for a person with Ebola
+Health care worker, like a doctor, nurse, or staff member at a hospital or clinic treating people with Ebola
+Volunteer or aid worker responding to an outbreak
+Lab worker who handles Ebola samples
+Close family or friend of someone with Ebola
+Infections are most likely when caregivers or health providers don't use strict infection control methods, like wearing gowns, gloves, eye goggles, and respirators, and using disinfectants on contaminated surfaces.
+Early on, Ebola can feel like the flu or other illnesses. Symptoms show up two to 21 days after an infection and usually include:
+Joint and muscle aches
+As the disease gets worse, it can cause bleeding inside the body, as well as from the eyes , ears , and nose. Some people will vomit or cough up blood , have bloody diarrhea , and get a rash .
+How Is Ebola Diagnosed?
+Sometimes it's hard to tell if a person has Ebola from the symptoms alone. Doctors may test to rule out other diseases like cholera or malaria.
+Tests of blood and tissues are the best ways to diagnose Ebola. Doctors can test for the virus or antibodies to the virus.
+If you have Ebola, youâll be isolated from other people right away to prevent spreading the disease to others.
+There's no cure for Ebola, though researchers are working on it.Â
+Â Two drugs are approved for treating Ebola caused by the Zaire species ( Orthoebolavirus zairense ).Â Both are monoclonal antibody drugs, which work like your body's natural antibodies to target a particular infection. The drugs are Inmazeb, which is a combination of three monoclonal antibodies, and Ebanga, made from a single monoclonal antibody. These medicines are given through an IV (intravenous) line so that the drug goes directly into a vein.Â
+Ebola treatment also includes supportive measures that can relieve symptoms and improve survival. These include:Â
+Fluids and electrolytes
+Blood pressure medication
+Medicines to reduce vomiting and diarrhea
+Medicines to reduce pain and fever
+Treatment for other infections
+These treatments may vary, depending on which symptoms and other conditions someone has.
+Research shows that youâre at risk of getting complications when you have Ebola, such as:
+Hypoxia (lack of oxygen in your body)
+Electrolyte imbalance
+Disseminated intravascular coagulation (DIC), a rare condition that causes clots in your blood vessels
+Hypovolemia, a condition where your body has low levels of blood or fluidÂ
+Refractory shock, when your body continuously has low blood pressureÂ
+Long-term effects of the Ebola virus
+Research has also shown that youâre at risk of having symptoms and complications after you recover from Ebola, too, including:
+Cranial nerve problems that may include pain, vertigo, weakness, and hearing lossÂ
+Meningoencephalitis (inflammation of the brain and membranes in the skull and spinal column)
+Eye pain and vision problems
+Â Ebola Virus Vaccine
+There are two types of licensed vaccines available to prevent Ebola in people at risk:
+Ervebo. This vaccine is approved by the U.S. FDA and by health agencies in several other countries to prevent illness from the Zaire strain of the virus. It can be used during an outbreak to try to limit spread.
+The vaccine is approved for people ages 1 year and older. Ervebo isn't generally recommended for anyone pregnant or breastfeeding, but the World Health Organization says pregnant or breastfeeding people can consider whether their possible risks may be outweighed by potential benefits during an active Ebola outbreak.Â
+Zabdeno and Mvabea.Â This vaccine is given in two doses. The European Medicines Agency authorized it in May 2020. People age 1 year or older can get the vaccine.Â
+Youâll get Zabdeno as your first vaccine dose. The second-dose Mvabea is given up to eight weeks later. But experts donât recommend this two-dose vaccine plan during an outbreak. Thatâs because itâs not designed to give you protection right away.Â
+For high-risk people like health care workers or volunteers living and working in areas with an Ebola outbreak, if youâve completed the two doses, you can get a Zabdeno booster shot four months after your second dose.Â
+How Can You Prevent Ebola?
+Keep in mind that Ebola poses little risk to most people. Caregivers and health workers responding to an outbreak are most at risk. If you are at risk, there are several ways you can protect yourself:
+Get vaccinated, if it's recommended for you â but don't let up on other prevention practices after vaccination.
+If someone has Ebola, avoid contact with their blood or other bodily fluids.
+Avoid contact with semen from a man who has recovered from Ebola until testing can show the infection has cleared.
+Avoid touching or handling things a person sick with Ebola may have come in contact with, such as bedding, clothes, needles, and medical equipment, and wash your hands frequently.
+Avoid going to burials during an outbreak, especially where customs may involve touching the dead person's body.Â
+If youâre in an area where Ebola is present, avoid contact with bats, monkeys, chimpanzees, and gorillas, since these animals can spread Ebola to people.Â
+If youâre a health care worker, wear masks, gloves, and goggles whenever you come into contact with people who may have Ebola, and keep up standard infection control practices even when you don't know someone's possible diagnosis.
+If youâve traveled back from a place with an Ebola outbreak, watch out for symptoms for as long as 21 days. If you notice any, tell your doctor right away.Â
+Ebola in the United States
+There's never been an Ebola disease outbreak in the United States. All the outbreaks have happened in sub-Saharan Africa.
+A few cases of Ebola have been reported and treated in the United States, all related to a major outbreak in western Africa in 2014-2016. During that outbreak, 11 people with Ebola were treated in the United States. Nine of those people, mostly health workers, were infected in western Africa. Two died, including a Liberian visitor to the U.S. and a doctor who had treated Ebola patients in Sierra Leone. Two U.S. nurses got Ebola while treating the Liberian patient, but both of them recovered.Â
+In addition, four people in the United States who worked with infected lab monkeys got infected with the Reston strain of Ebola in 1989. But none of those people got sick.Â
+Health experts say the risk of Ebola in the United States remains very low and that the U.S. can help keep it low by helping other countries prevent and respond to outbreaks.
+Ebola is a rare but serious disease that has caused outbreaks in Africa since since it was discovered in 1976. It's never caused a disease outbreak in humans in the United States. Risks for Americans, including travelers, remain low. Some drugs and vaccines are now available to help save lives and control outbreaks. Improved infection control practices and supportive care for patients can also make a difference.
+Add WebMD as a Preferred Source to see more of our trusted content across Google Search, AI Overviews, and AI Mode
+Baylor College of Medicine: "Ebola Virus."
+CDC: "Ebola Disease Basics," "Ebola Outbreak History," "Ebola Vaccine Product Information," âEbola Virus Disease (EVD) Information for Clinicians in U.S. Healthcare Settings.â
+Cleveland Clinic: "Ebola Virus."
+FDA: "Ervebo Package Insert."
+Infectious Diseases Society of America: "Ebola Facts."
+Mayo Clinic: "Ebola Virus and Marburg Virus: Treatments and Drugs,â âEbola Transmission: Can Ebola Spread Through the Air?â
+National Health Service (U.K.): âEbola Virus Disease.â
+Neurotherapeutics : âNeurological Complications of Ebola Virus Infection.â
+Occupational Safety and Health Administration: "Ebola: Control and Prevention."
+Penn Medicine: âCranial Nerve Conditions.â
+StatPearls: "Ebola Virus Disease."
+World Health Organization: "Ebola Virus Disease,â âEbola Virus Disease: Vaccines,â "Statement on Travel and Transport in Relation to Ebola Virus Disease (EVD) Outbreak."

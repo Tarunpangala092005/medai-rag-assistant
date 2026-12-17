@@ -1,0 +1,172 @@
+TITLE: Breast Cancer: Treatment
+SOURCE_URL: https://www.webmd.com/breast-cancer/breast-cancer-treatment
+
+How Do I Know Which Breast Cancer Treatment to Choose?
+What Are the Types of Breast Cancer Treatment?
+Tips to Help You Choose
+Side Effects of Breast Cancer Treatment
+Cancer Treatment, Premature Menopause, and Infertility
+Dealing With Visible Side Effects of Treatment
+Sadness and Depression
+Complementary and Integrative Medicine
+The âLook Good Feel Betterâ Program
+Breast cancer treatments are getting better all the time, and people have many more options today than ever. With so many choices, itâs a good idea to learn as much as you can about the ones that can help you the most.
+All breast cancer treatments have two main goals:
+To rid your body of as much of the cancer as possible (ideally, all of it)
+To keep the disease from coming back
+How Do I Know Which Breast Cancer Treatment to Choose?
+Your doctor will think about a few things before they recommend a treatment for you:
+The type of breast cancer you have
+The size of your tumor and how far the cancer has spread in your body (called the stage)
+Whether your tumor has receptors for HER2 protein, estrogen, and progesterone, or other specific features
+Whether your breast cancer is linked to certain genetic mutations
+Your age, whether youâve gone through menopause, other health conditions you have, and your personal preferences also play a role in this decision-making process.
+What Are the Types of Breast Cancer Treatment?
+Some treatments remove or destroy the disease within the breast and nearby tissues. These include:
+Surgery. Â For most people, one of the first steps is to take out the tumor. You may have chemotherapy before surgery to shrink the tumor. An operation called a lumpectomy removes only the part of your breast that has cancer. Itâs sometimes called breast-conserving surgery or a partial mastectomy. In a mastectomy, doctors remove the whole breast. There are different types of mastectomies and lumpectomies.
+Radiation therapy. This treatment uses high-energy waves to kill cancer cells. Many women under age 70 who have a lumpectomy get radiation, too. Doctors also might recommend this method if the cancer has spread. It helps destroy any cancer cells the surgeon couldnât remove. Radiation can come from a machine outside your body, or you might have tiny seeds that give off radiation placed inside your breast where the tumor was.
+Other treatments destroy or control cancer cells all over your body.
+Chemotherapy.Â This treatment uses drugs to kill cancer cells. You take the medicines as pills or through an IV. Many people get it after surgery to kill any cancer cells left behind. Doctors also prescribe it before surgery to make tumors smaller. Chemo works well against cancer, but it also can harm healthy cells.
+Hormone therapy. This treamtent uses drugs to prevent hormones â especially estrogen â from fueling the growth of breast cancer cells.Â Without estrogen, tumors that depend on this hormone for growth will shrink. T amoxifen ( Nolvadex ) is a good choice for women before and after menopause. For postmenopausal women, aromatase inhibitors are an option, including:
+Anastrozole ( Arimidex )
+Exemestane ( Aromasin )
+Some types of this therapy work by stopping the ovaries from making hormones, either through surgery or medication. Fulvestrant ( Faslodex ) is an injection that keeps estrogen from attaching to cancer cells.
+Elacestrant ( Orserdu ) is an oral drug that binds to estrogen receptors used to treat postmenopausal women or men with certain types of advanced breast cancer with an estrogen receptor 1 (ESR1) mutation. If you have an ESR1 mutation and ER-positive, HER2-negative metastatic breast cancer, imlunestrant (Inluriyo) may be an option for you. Itâs approved for people whose cancer grows after taking at least one other type of hormone therapy.
+Targeted therapy. Options like margetuximab ( Margenza ), pertuzumab ( Perjeta ), and trastuzumab ( Herceptin ) trigger your bodyâs immune system to help destroy cancer cells. These medicines target breast cancer cells that have high levels of a protein called HER2.Â Ado-trastuzumab emtansine ( Kadcyla ) and fam-trastuzumab deruxtecan ( Enhertu ) combine trastuzumab and chemotherapy to target HER2-positive cancer cells. F am-trastuzumab deruxtecan is approved for neoadjuvant (before surgery) and adjuvant (after surgery) treatment of early-stage HER2-positive breast cancer.
+The medications lapatinib ( Tykerb ), neratinib ( Nerlynx ), and tucatinib (Tukysa) block types of protein in cancer cells called kinases. Abemaciclib ( Verzenio ), palbociclib ( Ibrance ), and ribociclib ( Kisqali ) are kinase inhibitors often used with an aromatase inhibitor or the drug fulvestrant ( Faslodex ) in people with certain types of advanced cancer. Ibrance is now FDA approved for use in combination with trastuzumab (with or without pertuzumab) and endocrine therapy for maintenance treatment of HR-positive, HER2-positive locally advanced or metastatic breast cancer (after induction treatment).
+Abemaciclib (Verzenio) can be used alone in women who have already been treated with hormone therapy and chemotherapy.Â Alpelisib ( Piqray ) is a PI3K inhibitor used to treat certain types of breast cancer in people who have a PIK3CA gene mutation. Capivasertib (Truqap) is sometimes used with fulvestrant if cancer cells have changes in PIK3CA, AKT1, or PTEN genes.
+The medication sacituzumab govitecan-hziy ( Trodelvy ) combines an antibody with chemotherapy. ItâsÂ been approved to treat triple-negative breast cancer thatâs spread.Â The antibody-drug conjugate (ADC) datopotamab deruxtecan ( Datroway ) targets cancer cells that have a specific protein called TROP-2 on their surface. The antibody attaches to TROP-2 and delivers a chemo drug directly into the cancer cell, killing it. This can keep the cancer from growing and may cause it to shrink in size.
+A new class of drugs called PARP inhibitors targets a protein inside of cancer cells.Â PARP inhibitors include olaparib ( Lynparza ) and talazoparib ( Talzenna ).
+A new targeted therapy, vepdegestrant ( Veppanu ) is the first FDA-approved proteolysis targeting chimera (PROTAC), a targeted protein degrader. It is an oral cancer drug taken once daily with food for people with estrogen-receptor-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer, whose disease has progressed after at least one prior hormone (endocrine) therapy. An FDA-authorized test confirming ESR1 mutation must be given before starting treatment.Â
+Immunotherapy.Â This treatment uses your own immune system to target and fight cancer.Â The drug pembrolizumab ( Keytruda ) blocks a protein on certain immune cells called T cells that stimulates the immune system to attack tumor cells. Itâs used with chemotherapy to treat triple-negative breast cancer.Â The medication sacituzumab govitecan-hziy ( Trodelvy ) combines an antibody with chemotherapy. ItâsÂ been approved to treat triple-negative breast cancer thatâs spread.Â
+Your treatment may include a combination of surgery, radiation therapy, chemotherapy, targeted therapy, hormone therapy, or immunotherapy.
+Tips to Help You Choose
+Although there are some typical breast cancer treatment plans, you do have choices.
+Learn About the Risks and Benefits
+Think About Joining a Support Group
+Consider Clinical Trials
+Side Effects of Breast Cancer Treatment
+Most breast cancer treatments have side effects. Many go away when the therapy stops. Some may show up later.Â
+Common side effects include:
+Symptoms of menopause, such as hot flashes
+Trouble getting pregnant
+Trouble thinking clearly ( sometimes called âchemo brainâ)
+Cancer Treatment, Premature Menopause, and Infertility
+About a 1 in 4 of the estimated 300,000 women diagnosed with breast cancer in the U.S. each year havenât gone through menopause.
+Some chemotherapy and hormone therapy drugs that treat breast cancer can cause permanent or temporary infertility or early menopause. Women who havenât yet gone through menopause should use birth control while having these treatments because some chemotherapy drugs are linked to birth defects.
+Chemotherapy-induced menopause happens in 10% to 50% of women younger than 40 and in 50% to 94% of women over 40. After chemo, you may have months or even years of uneven ovarian function.
+Radiation therapy wonât cause infertility unless it is directed at both ovaries. Depending on the type and extent of the breast cancer, your ovaries may be surgically removed or radiated to lower the amount of estrogen that your body makes. This will cause permanent infertility.
+Women with breast cancer who want to start or expand a family later on should consider options to keep fertility before beginning treatment. These include:
+Freezing eggs or embryos
+Freezing ovarian tissue, in which egg-producing tissue from your ovaries is removed and frozen
+Egg donation, in which you can get eggs from a donor that are fertilized and implanted after cancer treatment
+Hormonal suppression of your reproductive organs, which involves using hormones to put your reproductive organs in a dormant (inactive) state to protect the cells that develop into eggs (germ cells) from damage by chemotherapy (this approach is still being investigated)
+Dealing With Visible Side Effects of Treatment
+You may be able to see some of the side effects of breast cancer treatment, and this can take an emotional toll. But thereâs a lot you can do to cope with them, and that can help you feel better.
+If youâve had a mastectomy , you can use an external prosthesis instead of (or before) breast reconstruction surgery. You tuck it into a bra or attach it to your skin with double-sided tape.
+If you choose to get one:
+Ask your doctor for a prescription for an external prosthesis. Then, it can usually be covered by insurance.
+Ask your oncologist for a referral to a specialized store that sells external prostheses. You may also find them in some lingerie departments.
+Make an appointment with a breast prosthesis consultant and allow yourself about an hour to get fitted.
+Try a variety of them to see which feels and looks the best on you.
+Some chemo kills fast-growing cells, like hair follicles, whether those cells are cancer or not. Hair loss is different for everyone, and it depends on the type of chemo youâre taking. Radiation and hormonal treatments may also cause this side effect.
+Some people use cooling caps to help reduce hair loss due to chemotherapy.Â Cooling the scalp before, during, and after may reduce the amount of chemo that gets to hair follicles. Since there are some long-term safety concerns about using a cooling cap, itâs best to talk with your doctor before you decide to use one.
+If you lose hair from chemo, itâs likely to fall out within one or two weeks of starting treatment. It may thin or fall out almost all at once. It's common to lose hair over your whole body, not just on your head. This means you may lose eyelashes and eyebrows as well as nose, arm, leg, and pubic hair.
+Hair can begin to grow back even before your treatment is done. It may be thinner or a different color or texture.
+You can prepare for hair loss and make it easier to deal with. For example, many women find it helpful to cut their hair short before it starts falling out. This way, you can avoid losing large clumps of it in the shower or waking to large amounts on your pillow.
+Here are some other tips that may help:
+Some people prefer to wear scarves, warps, caps, or hats during treatment
+Ask your oncologist for a âcranial prosthesisâ prescription to help ensure insurance coverage for a wig
+Check with wig retailers and makers, your hair stylist, or the American Cancer Society to learn about wig and hair product options
+Before you begin chemotherapy, match your hair texture or color to wigs. This is also a good time to have a wig styled. But if you get fitted with a wig early, know that it may fit slightly differently once you lose your hair.
+Prepare loved ones, especially children, for how you'll look with your hair gone. It may help to involve them in choosing scarves and other products.
+If you choose to go bald, remember to use sunscreen on your head when in the sun. Keep your head warm in cold climates, too.
+Doctors call this lymphedema. Itâs swelling in the arm on the side where youâve had breast or lymph node surgery. It can also happen after you get radiation. Itâs often a temporary side effect, but it can be permanent. If so, it can affect your quality of life.
+You can lessen its impact if you spot the symptoms of it early:
+Donât ignore any swelling in your arm
+Avoid injuring the skin of an affected arm
+Wear gloves when you garden or do housework
+Avoid extreme water temperature changes
+Keep your arm protected from the sun
+Avoid getting shots or IVs on your affected arm
+Donât carry heavy handbags or wear heavy jewelry on the affected side
+The swelling may affect the type of clothing you can wear. You may need an elastic compression sleeve to control swelling, along with more loose-fitting clothes.
+Ask your doctor for a referral to a certified lymphedema therapist. They can show you safe exercises and other techniques to help you avoid or reduce swelling.
+You might have either during your treatment. Weight loss might be due to nausea, vomiting, or appetite changes. Weight gain is sometimes brought on by chemotherapy or hormone therapy, which can both cause early menopause. But some other medications you may take can also cause you to put on extra pounds, as can changes in your diet and being less active.
+Now is not the time to diet. Eat nutritious, balanced meals to help yourself stay at a healthy weight, keep up your energy, and heal.
+These recommendations may help:
+Eat plenty of protein, but limit saturated fat, sugar, alcohol, and salt
+Eat smaller meals more often throughout the day, especially if youâre nauseated
+Exercise to help with weight control and to keep up your appetite
+Exercise helps with other side effects too, such as fatigue and depression (But ask your doctor what activity level is right for you)
+Find an exercise partner to help you stick with a routine â Even a few minutes a day can make a positive difference in how you feel
+Skin and nail changes
+You might notice these after chemotherapy, radiation, or hormone treatment.
+Skin changes may include:
+Redness from radiation and certain types of chemo may get worse if you expose your skin to the sun.
+Itâs rare, but skin damage can happen if chemo drugs given through a vein (IV) leak onto your skin.
+Let your doctor know about any breaks or cuts in your skin, which can become infected. Also:
+Check with your medical team before you use any skin products, including lotions, powders, perfumes, creams, deodorants, body oils, or home remedies (Additives in some products can worsen skin reactions)
+Avoid detergents with dyes and perfumes
+Keep your skin clean and dry â Use a mild soap, and pat your skin dry after bathing
+Use a rich moisturizer as recommended by your doctor several times a day to help with dry skin
+Use sunscreen when youâreÂ in the sun
+Wear loose-fitting, natural fabrics like cotton and silk
+Nail beds may become darkened or discolored. Your nails may crack, split, or become rigid. Sometimes, they may even lift off the nail bed. Tell your doctor if this happens. It increases the risk of infection. Other nail tips:
+Cut them short to minimize splitting
+Avoid artificial nails, which may increase the risk of an infection (It's OK to use nail polish, but remove it with a non acetone-based remover, which is less drying)
+Use a cuticle remover cream or gel, massaging it into your nails
+Donât bite or tear at your nails or cuticles
+Avoid professional manicures, or bring your own sanitized instruments
+Limit the time you have your hands in water to lower the risk of fungal infections
+Skin and nail changes usually go away when your treatment ends.
+Sadness and Depression
+Breast cancer will have an effect on your emotions. You may feel tired, frustrated, angry, and sad at different times. Depression can sometimes happen during breast cancer. Chemotherapy, hormonal therapy, and some pain medications can help cause these feelings or make them worse.
+Signs that youâre depressed include:
+Loss of interest in things you usually enjoy
+Trouble sleeping or sleeping more than usual
+If you have depressed feelings, talk to your doctor. They can help you figure out if itâs because of depression or extreme fatigue. They may be able to switch out one or more of your medications. They may suggest complementary medicine such as yoga or art therapy. If needed, they can prescribe antidepressants or refer you to a therapist.
+Depression can make it hard for you to stay on your cancer treatment. Itâs important to manage the feeling so that it doesnât overwhelm you. There are simple things you can do to help yourself feel better, a little at a time:
+Remember that your feelings can and will change
+Do things that make you feel calm and relaxed, like take a walk, watch your favorite TV show, or work on a puzzle
+Get moderate exercise
+Break chores into smaller steps and let others help you when possible
+Eat a healthy diet and stay away from refined, sugary foods and alcohol
+Spend time every day with a friend or loved ones
+Find someone you can talk to, whether itâs a friend, loved one, or therapist
+Put off important decisions until you feel better
+Remember to go easy on yourself: Donât expect to do everything you did at the same pace as you did before you had cancer.Â
+Both breast cancer and the treatment you get for it cause symptoms and side effects. Even if the main goal of your treatment is a cure, palliative care that eases discomfort and emotional distress is an important part of your treatment. You can have palliative care while you continue to have therapy focused on curing the disease.
+The type of palliative care you get depends on several things, such as your:
+Talk to your doctor about palliative care at the start of your treatment. Theyâll help you find the type that fits your needs as your treatment goes on. Your options may include medications, chemo, or radiation to shrink tumors and ease pain, along with changes to your diet, mental health care, stress reduction, and more.
+Complementary and Integrative Medicine
+Complementary and integrative medicine are practices that arenât part of standard treatment but can be used along with it as part of your cancer treatment plan. Itâs different from alternative medicine, which is used in place of standard medical treatment. Some alternative treatments arenât backed by science. They not only wonât treat your cancer, but they could be dangerous, too.
+Complementary medicine doesnât treat your cancer directly. But it can help you:
+Lessen symptoms of cancer or its treatment, such as nausea or pain
+Ease stress and anxiety
+Feel more in control of your treatment
+Have a better quality of life
+These are just a few of the many forms of complementary medicine available:
+Meditation, hypnosis, and guided imagery
+Creative therapy, such as painting, writing, music, or crafts
+Botanicals, including herbs and cannabis
+If you want to try complementary medicine as part of your treatment plan, talk to your doctor first. Some things that seem harmless could actually be dangerous when you have cancer or could negatively impact your treatment. Your doctor can suggest therapies that are right for you and have been proven to be safe and able to meet your goals for using them. The National Cancer Institute has a list of current clinical trials for complementary therapies at its website.
+The âLook Good Feel Betterâ Program
+The American Cancer Society teamed up with the Personal Care Products Council and the National Cosmetology Association to create âLook Good Feel Better.â This program teaches beauty techniques that can boost your natural appearance and how you feel about yourself after your cancer treatment.
+For more information, call 800-395-LOOK (800-395-5665), orÂ go to the website: lookgoodfeelbetter.org.
+Add WebMD as a Preferred Source to see more of our trusted content across Google Search, AI Overviews, and AI Mode
+Photo Credit: Portra/Getty Images
+Susan Brown, director of education, Susan G. Komen for the Cure.
+Terri Ades, RN, director of cancer information, American Cancer Society.
+Journal of Clinical Oncology: â Trastuzumab-related cardiotoxicity among older breast cancer patients .â
+National Cancer Institute: â Complementary and Alternative Medicine ,â â Clinical Trials for Complementary or Alternative Medicine Procedure(s) ,â â Cancer Stat Facts: Female Breast Cancer .â
+FDA: â FDA approves olaparib for adjuvant treatment of high-risk early breast cancer ,â â FDA approves elacestrant for ER-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer ,â â Label: INLURIYO (Imlunestrant) ,â " FDA approves datopotamab deruxtecan-dlnk for unresectable or metastatic, HR-positive, HER2-negative breast cancer, " " FDA approves vepdegestrant for ER-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer ."
+American Cancer Society: â Surgery for Breast Cancer ,â â Radiation Therapy for Breast Cancer, â â Chemotherapy for Breast Cancer, â â Hormone Therapy for Breast Cancer ,â â Targeted Drug Therapy ,â â Cold Caps and Scalp Cooling .âÂ
+BreastCancer.org: â Breast Cancer Treatment Side Effects ,â â Shorter Radiation Regimen Causes Fewer Side Effects, Offers Better Quality of Life Than Traditional Regimen ,â â Complementary Therapy ,â â Depression ,â â Lynparza Approved To Treat High-Risk, Early-Stage, HER2-Negative Breast Cancer With BRCA Mutation. âÂ
+Look Good Feel Better: â Contact .â
+Penn Today: â Penn Study: Majority of Women with Early-Stage Breast Cancer in U.S. Receive Unnecessarily Long Courses of Radiation .â
+The University of Texas MD Anderson Cancer Center: â Accelerated partial breast irradiation .â
+Harvard Health: â When can women with early-stage breast cancer skip radiation after lumpectomy? â
+Susan G. Komen: â Long Term Side Effects of Breast Cancer Treatment .â
+Living Beyond Breast Cancer: â Complementary and integrative medicine for metastatic breast cancer. â
+Mayo Clinic: â Cancer Treatment .â

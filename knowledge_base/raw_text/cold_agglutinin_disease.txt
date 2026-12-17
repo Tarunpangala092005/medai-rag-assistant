@@ -1,0 +1,60 @@
+TITLE: Cold Agglutinin Disease
+SOURCE_URL: https://www.webmd.com/women/what-is-cold-agglutinin-disease
+
+Symptoms of Cold Agglutinin Disease
+What Causes Cold Agglutinin Disease?
+Diagnosing Cold Agglutinin Disease
+Cold Agglutinin Disease Treatment
+Taking Care of Yourself
+Cold agglutinin disease (CAD) is a condition that makes your bodyâs immune system attack your red blood cells and destroy them. Itâs triggered by cold temperatures, and it can cause problems that range from dizziness to heart failure. Itâs also called cold antibody hemolytic anemia.
+About 1 person in 300,000 gets cold agglutinin disease. It shows up most often in people over 60, and women are more likely to get it than men.
+When you breathe in, your red blood cells carry oxygen from your lungs to the rest of your body. Then they carry carbon dioxide back to the lungs for you to breathe out. A typical red blood cell lives about 120 days.
+Your bodyâs immune system makes proteins called antibodies that help you fight off infections. Some of these antibodies are called cold agglutinins because theyâre triggered when your bodyâs temperature is below normal.
+With CAD, those antibodies attach themselves to red blood cells instead of to bacteria or viruses and eventually kill the red blood cells. When they do that faster than your body can replace red blood cells, it leads to a condition called anemia, which is when your body doesnât have enough red blood cells.Â
+Symptoms of Cold Agglutinin Disease
+CAD can make you feel weak and tired. Other signs of it include:
+Dizziness and headaches
+Sore back, legs, or joints
+Irritability or changes in your behavior
+Chest pains or an irregular heartbeatÂ
+In women, cold agglutinin disease sometimes keeps them from having periods.
+Some people who have cold agglutinin disease also may get a cold, numb feeling, and loss of color in their fingers or toes, known as Raynaudâs phenomenon.
+Symptoms are typically worse in the winter when temperatures are lower.
+What Causes Cold Agglutinin Disease?
+Most of the time, cold agglutinin disease happens by itself, without any other related health problem. Doctors call that the primary, or idiopathic, form of the condition, and they donât know why it happens.
+In other cases, another illness can bring on cold agglutinin disease. One of the most common conditions that triggers it is lymphoma , especially in people over 60. That's a type of cancer that affects your lymph nodes . But it also can happen if you have:
+A bacterial infection like E. coli , syphilis , or Legionnaireâs disease
+A virus, like the ones that cause the flu , hepatitis C, or AIDS
+A parasitic infection like malaria
+Other conditions that cause your immune system to turn on your body
+Other kinds of cancer that affect your blood cells, like multiple myeloma or leukemia
+Diagnosing Cold Agglutinin Disease
+If your doctor thinks you have cold agglutinin disease, blood tests can tell. A nurse or lab technician will take a sample of your blood so it can be looked at under a microscope.
+A complete blood count checks for signs of anemia, like lower numbers of red blood cells and a larger-than-normal number of new red blood cells.
+Your doctor will also want to see if the red blood cells are clumping together, which is another sign of the illness.Â
+If a complete blood count shows signs of CAD, another kind of blood test will look for a higher-than-normal number of cold agglutinins, the antibodies that kill red blood cells. This is called a direct antiglobulin test or a Coombs test.
+Your doctor may also feel your midsection to see if your liver or spleen is larger than it should be.
+Cold Agglutinin Disease Treatment
+This depends on how serious your symptoms are and whether CAD happened on its own or because of another illness.
+If you have another condition thatâs led to CAD, your doctor will try to treat that first and see if it helps your symptoms. For example, if it was brought on by bacteria or a virus, your symptoms may go away a few months after you get over the infection.
+If your symptoms are mild, you may not need treatment. You may be able to avoid problems by keeping warm and staying out of cold weather.
+If your red blood cell count is very low, your doctor may need to filter your blood to get rid of the antibodies that are causing your condition (a procedure called plasmapheresis) or give you a blood transfusion. These are short-term treatments that can give you temporary relief, but they donât do anything about the cause of the problem.
+If your anemia is severe, you may need to take medication. The only drug approved to specifically treat CAD isÂ sutimlimab-jome (Enjaymo). It works by inhibiting the destruction of red blood cells and so decreases the need for blood transfusions.
+Another drug commonly used for CAD is rituximab , a drug that targets certain immune cells. (It was originally made to treat lymphoma.) Youâll probably get a dose once a week for several weeks.
+If these treatments donât work, your doctor might suggest a drug called bortezomib that was made to treat a kind of cancer called multiple myeloma.
+Taking Care of Yourself
+Living with CAD starts with keeping warm. That means bundling up in winter and sometimes even in summer, since air-conditioning can sometimes trigger a reaction. You may want to bring extra clothing or find comfortable undergarments you can wear on a regular basis.
+You might need to stay away from cold foods and drinks as well.
+Cold agglutinin disease is a rare condition, but if you have it, youâre not alone. Support organizations and online communities can help you learn more and connect with others who are going through the same things.
+Add WebMD as a Preferred Source to see more of our trusted content across Google Search, AI Overviews, and AI Mode
+National Institutes of Health Genetic and Rare Diseases Information Center: âCold agglutinin disease.â
+National Organization for Rare Disorders: âAnemia, Hemolytic, Cold Antibody.â
+American Society of Hematology: âBlood basics.â
+Blood : âCold agglutinin disease.â
+Proceedings of the Royal Society of Medicine : âCold agglutinin disease with Raynaud's phenomenon.â
+Blood Advances : âCold agglutinin disease burden: a longitudinal analysis of anemia, medications, transfusions, and health care utilization.â
+Hematology : âPrimary chronic cold agglutinin disease: An update on pathogenesis, clinical features and therapy.â
+American Association for Clinical Chemistry, Lab Tests Online: âCold agglutinins.â
+Current Opinion in Pharmacology : âAnti B cell therapy (rituximab) in the treatment of autoimmune diseases.â
+Haematologia : âPrimary chronic cold agglutinin disease: a population based clinical study of 86 patients.â
+coldagglutinindisease.org.

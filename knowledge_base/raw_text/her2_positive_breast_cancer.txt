@@ -1,0 +1,157 @@
+TITLE: HER2-Positive Breast Cancer
+SOURCE_URL: https://www.webmd.com/breast-cancer/her2
+
+What Is HER2-Positive Breast Cancer?
+Symptoms of HER2-Positive Breast Cancer
+Causes and Risk Factors for HER2-Positive Breast Cancer
+Diagnosis of HER2-Positive Breast Cancer
+Questions for Your Doctor
+HER2-Positive Breast Cancer Treatment
+HER2-Positive Breast Cancer Complications
+Taking Care of Yourself
+Outlook for HER2-Positive Breast Cancer
+HER2-Positive Breast Cancer Prevention
+HER2-Positive Breast Cancer FAQs
+What Is HER2-Positive Breast Cancer?
+HER2-positive breast cancer is when breast cancer cells have a protein receptor called human epidermal growth factor receptor 2 (HER2). Normally, this protein helps breast cells grow, divide, and repair themselves. But sometimes, something goes wrong in the gene that controls the HER2 protein and your body makesÂ too manyÂ of these receptors. This causesÂ your breast cells to grow and divide uncontrollably. About 15%-20% of Â breast cancers are HER2-positive.
+While HER2 is more aggressive than other types of breast cancer, there are treatments that can help. You can go over treatment options with your doctorÂ and come up with a plan that's best for you.
+Symptoms of HER2-Positive Breast Cancer
+A lump in your breastÂ that feels different from the area around it is the most common symptom of breast cancer.
+Other symptoms of HER2-positive breast cancer can include:
+A change in its shape
+Skin irritation or dimpling
+Pain in the breast or nipple
+Redness or thickness of the nipple or breast skin
+Discharge from the nipple (not breast milk)
+If you've noticed a difference in yourÂ breastsÂ during a self-exam or if a mammogram has shown a growth, see a doctor.
+Causes and Risk Factors for HER2-Positive Breast Cancer
+Doctors don't know the exact causes of breast cancer. Experts think it may be caused by a combination of things, including your genes, environment, and lifestyle.
+Some common risk factors for HER2-positive breast cancer are:
+Being female or assigned female at birth
+Having overweight or obesity
+Drinking alcohol more than moderately
+Early onset of period
+Late onset of menopause
+Having had breast cancer before
+Having previous radiation to the chest for a condition such as lymphoma
+Using some types of hormone replacement therapy (HRT) or birth control pills
+You can't inherit a bad copy of the HER2 gene from a parent, and you can't pass it on to your children.
+Diagnosis of HER2-Positive Breast Cancer
+If you're diagnosed with breast cancer, theÂ doctor will check if yours is HER2-positive. They'll probably give you one or more of these tests:
+The IHC test uses certain antibodies that identify the HER2 protein in a sample of breast cancer tissue.
+The FISH test uses fluorescent pieces of DNA that stick to the HER2 gene in cells, which can then be counted under a microscope.
+TheÂ Inform Dual ISH test uses stains that color HER2 genes in a tissue sample so they can be counted under a microscope. This test offers results faster than the FISH HER2 test . Labs can get results from the Dual ISH test overnight, while the FISH test can take several days.
+Sometimes, the results of a single test aren't clear. If that happens, your doctor may order another type.
+Questions for Your Doctor
+It can be hard to remember all the questions youâd like to ask the doctor during an appointment. Here are some to start with. You can also make a list of your own questions and take them with you.Â
+Where exactly is my cancer?
+How are you sure my cancer is HER2-positive?
+What are my treatment options?
+What treatment do you think will work best for me?
+How quickly do I need to start the treatment?
+How will the treatment make me feel?
+Is there a clinical trial I should consider?
+Will I be able to work?
+Do I need to have my breasts removed?
+Do I needÂ radiation?
+Do I needÂ chemotherapy ?
+Do I need hormone treatment?
+Will my insurance cover my treatment?
+What if my cancer doesn't respond to the treatment?
+HER2-Positive Breast Cancer Treatment
+Because your breast cancer is HER2-positive, your doctor will treat it in a special way. Depending on the size of your cancer and whether it has spread, treatment could involve:
+Surgery. For cancer stages I through III, your treatment will probably start with surgery. There are two main types:
+Lumpectomy or breast-conserving surgery, in which your surgeon removes the tumor and some surrounding tissue
+Mastectomy, in which your entire breast is removed
+You could also have surgery to check if the cancer has spread to nearby lymph nodes:
+Sentinel lymph node biopsy (SLNB) removes only the lymph node(s) under the arm to which the cancer would likely spread first.
+Axillary lymph node dissection (ALND) removes more lymph nodes from under the arm.
+Surgery may also be an option for stage IV, or metastatic, cancer to prevent or treat symptoms or complications.
+Chemotherapy. You might get it:
+Before surgery to shrink the tumor
+After surgery to kill any remaining cancer cells
+To treat cancer that has spread
+In combination with other medications
+Radiation.Â You could get this treatment after surgery to lower the chances your cancer will return or if your cancer has spread to other areas of your body. There are two main types:
+External beam radiation, in which a machine directs radiation to the area where the cancer was
+Brachytherapy, in which your doctor puts radioactive pellets inside your body for short periods
+Targeted therapy. This includes drugs that specifically work to kill or stop the growth of cancer-causing cells without damaging healthy cells. They are often used together with other types of treatment.
+Monoclonal antibodiesÂ are drugs that attach to HER2 receptors and block them. This helps stop the growth of cancer cells. These drugs include:
+Margetuximab âââââââ ( Margenza ). This monoclonal antibody drug is sometimes given with chemotherapy to treat advanced breast cancer.
+Pertuzumab ( Perjeta ).Â This monoclonal antibody comes as an IV into a vein. Perjeta may be combined with trastuzumab and chemo, either before or after surgery to treat early-stage breast cancer, or to treat advanced breast cancer.Â
+Trastuzumab (Herceptin).Â This is a treatment for early- and late-stage HER2-positive breast cancer. Often, itâs given together with chemotherapy.Â
+Trastuzumab and hyaluronidase ( Herceptin Hylecta ). This form of trastuzumab is given as an injection under the skin.
+Trastuzumab, pertuzumab, and hyaluronidase injection (Phesgo).Â This is a combination of three drugs you get as a shot under your skin.
+Kinase inhibitors block a protein called kinase that causes uncontrolled cancer cell growth. They come as a pill that you take every day. Kinase inhibitors include:
+Neratinib ( Nerlynx )
+Tucatanib (Tukysa) The CDK4/6 inhibitor palbociclib ( Ibrance ) is now FDA approved for use in combination with trastuzumab (with or without pertuzumab) and endocrine therapy for maintenance treatment of HR-positive, HER2-positive locally advanced or metastatic breast cancer (after induction treatment).
+The CDK4/6 inhibitor palbociclib ( Ibrance ) is now FDA approved for use in combination with trastuzumab (with or without pertuzumab) and endocrine therapy for maintenance treatment of HR-positive, HER2-positive locally advanced or metastatic breast cancer (after induction treatment).
+Antibody-drug conjugates are two medicines in one: A monoclonal antibody combined with chemo. The antibody finds the cancer cells and delivers the chemo directly to them. Examples of these drugs are:
+Ado-trastuzumab emtansine ( Kadcyla ). This combination medication delivers the chemotherapy medicine emtansine to HER2-positive cancer cells in a targeted way, by attaching it to trastuzumab.
+Fam-trastuzumab deruxtecan ( Enhertu ). This medication combines the chemotherapy drug deruxtecan with trastuzumab.
+You may be on this treatment for a long time -- up to a year. Staying on medication lowers the chance that your disease will come back.
+Hormone therapy. If your cancer is also hormone receptor-positive, meaning that it needs the hormone estrogen to grow, then you may also take drugs that lower this hormone or block its effects on cancer cells. There are two main types of hormone therapy:
+Drugs that block or damage estrogen receptors:
+Fulvestrant ( Faslodex )
+Tamoxifen ( Nolvadex )
+Toremifene ( Fareston )
+Drugs that lower estrogen levels (aromatase inhibitors, or AIs):
+Anastrozole ( Arimidex )
+Exemestane ( Aromasin )
+Taking hormone therapy after surgery helps reduce the risk of your cancer coming back. Usually, youâll stay on hormone therapy for at least 5 years.
+Clinical trial. Ask your doctor if a clinical trial is a good option for you. These studies test treatments that are not yet available to everyone to see how well they work and how safe they are. There are pros and cons to joining a clinical trial. Talk to your doctor about them.
+HER2-Positive Breast Cancer Complications
+HER2-positive breast cancer can spread to other parts of the body. Metastatic breast cancer is the term for cancer that has spread. The HER2-positive type of breast cancer is aggressive, and it spreads faster than other breast cancer types.
+Most often, HER2-positive breast cancer spreads to the:
+Metastatic breast cancer can cause complications such as bone fractures, trouble breathing, and seizures . Depending on where the cancer spreads, it could be life-threatening. Following the treatment plan your doctor recommends can reduce your risk for complications. Even so, let your doctor know if you have symptoms such as shortness of breath, bone pain, or headaches.
+Taking Care of Yourself
+Having breast cancer can be overwhelming. Remember, though: You're in control of your treatment decisions and how you live your life.
+These tips can help you stay healthy while you get treatment:
+Be as active as possible.Â While you might feel too tired to complete your usual jog or Pilates session, do what you can. Even a slow walk in the fresh air can give you more energy, boost your mood, and help you sleep better. Slowly work up to at least 150 minutes of aerobic exercise and 2 days of strength training a week.
+Eat to nourish your body.Â Chemo and other treatments can sap your strength. Replenish nutrients by eating lots of fruits and vegetables, fish, nuts, eggs, whole grains, and lean meats.
+Rest as much as you can.Â No matter how tired you feel, the stress of having cancer and the side effects from your treatment could keep you awake at night. To help you get more rest, try to stay on a regular sleep schedule. Avoid things that might keep you from sleep, including caffeine and electronics (phone, computer, TV) before bedtime.
+Control stress. Â Life with cancer is undoubtedly stressful. Do what you can to combat stress. Practice meditation, yoga , or deep breathing. Listen to music. Take a walk outside. Talk to a counselor or therapist.Â
+Get the support you need. This could involve learning about breast cancer, talking with someone, or getting help with daily tasks. The right support can make a huge difference in how you feel.Â
+The American Cancer Society is a good starting place to find the support you and your family may need during treatment and after. You may want to join a support group. That's a good way to meet people who are going through or have gone through the same experience.
+Let your family and friends know how you're feeling. Tell them what they can do to help you. They may want to help but not know what to do. Also, consider talking with a counselor. That could help you handle the emotions that can come with having cancer.
+Bring joy back into your life.Â Breast cancer treatment can be a challenging period in your life, but you can still experience happiness. Take time to do the things you love, whether thatâs going out to dinner with friends, watching a funny movie, or reading your favorite book.
+Outlook for HER2-Positive Breast Cancer
+HER2-positive breast cancer is aggressive and it spreads faster than other breast cancer types. But new targeted therapies have made HER2-positive breast cancer easier to treat and survive.
+Medications can reduce the chance of the cancer returning after treatment. And even if the cancer does come back, there are ways to manage it.Â
+Around 90% of people who are diagnosed with HER2-positive breast cancer are still alive 5 years after diagnosis. The specific outlook for this type of cancer depends on what treatment you get, the stage of your cancer, and whether it has receptors for the hormone estrogen .
+The 5-year survival for a HER2-positive, hormone receptor-positive breast cancer is:
+Localized (cancer is only in the breast): 99%
+Regional (cancer has spread to lymph nodes or other structures near the breast): 90%
+Distant (cancer has spread to distant lymph nodes or organs): 46%
+The 5-year survival for a HER2-positive, hormone receptor-negative breast cancer is:
+These numbers are based on large groups of people with HER2-positive breast cancer. They donât necessarily reflect what will happen to you. Your doctor can give you a better idea of your outlook.
+HER2-Positive Breast Cancer Prevention
+You canât always prevent breast cancer, but some risk factors are under your control. These lifestyle changes might lower your odds of getting HER2-positive breast cancer:
+Do aerobic exercises on most days of the week.
+Eat a nutrient-rich diet thatâs high in fruits and vegetables and low in red meat and processed meats.
+Get down to a healthy weight if you are overweight or you have obesity .
+Avoid or limit alcohol.
+HER2-positive breast cancers have a protein that helps them grow. This type of breast cancer tends to be more aggressive and spreads faster than other types. But thanks to monoclonal antibodies and other new targeted therapies, people are surviving longer with this cancer.
+HER2-Positive Breast Cancer FAQs
+How serious is HER2-positive breast cancer?
+HER2-positive breast cancer is an aggressive and fast-growing form, but it is very treatable.
+What is the life expectancy of a HER2-positive breast cancer patient?
+Life expectancy varies based on the cancer stage. On average, 90% of people with HER2-positive breast cancer are still alive 5 years after their diagnosis.
+Is it better to be HER2-positive or negative?
+HER2-positive breast cancers tend to grow and spread faster than HER2-negative ones, but they also respond better to treatment.
+What is the long-term treatment for HER2-positive breast cancer?
+Treatment with targeted therapies, such as monoclonal antibodies plus chemo, may continue for a year. The goal of long-term treatment is to prevent the cancer from coming back.
+Add WebMD as a Preferred Source to see more of our trusted content across Google Search, AI Overviews, and AI Mode
+American Cancer Society: âBreast Cancer Facts & Figures 2017-2018,â âBreast Cancer HER2 Status,â âHormone Therapy for Breast Cancer,â "How is breast cancer diagnosed?" "Signs and Symptoms of Breast Cancer,â âTargeted Drug Therapy for Breast Cancer,â âTreatment of invasive breast cancer, by stage,â âTreatment of Breast Cancer, Stages I-III,â âUnderstanding Your Pathology Report: Breast Cancer.âÂ
+Biotechnology Healthcare: â New Automated HER2 Test Promises Faster, More Accurate Testing.â
+Boston Medical Center: âHER2-Positive Breast Cancer.â
+Breastcancer.org: "HER2 Status," "How Triple-Negative Breast Cancer Behaves and Looks,â âInform HER2 Dual ISH Test,â âSPoTLight HER2 CISH Test.â
+Breast Cancer Research Foundation: âWhat Is HER2-Positive Breast Cancer?â
+Cancer Medicine: âRelationship of Established Risk Factors with Breast Cancer Subtypes.â
+Cleveland Clinic: âHER2-Positive Breast Cancer,â âHow Fast Can HER-2 Positive Breast Cancer Spread?â
+Lab Tests Online: âHER-2/neu.â
+Mayo Clinic: âCancer Survivors: Care for Your Body After Treatment,â âHER2-positive breast cancer: What is it?â
+Moffitt Cancer Center: âHER2 Positive Breast Cancer Risk Factors.â
+National Cancer Institute: âCancer Stat Facts: Female Breast Cancer Subtypes.â
+Susan G. Komen: âTargeted Therapies for HER2-Positive Early Breast Cancer.â
+UT Southwestern Medical Center: âHow to Practice Self-Care During Cancer.â

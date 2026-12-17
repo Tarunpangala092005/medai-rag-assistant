@@ -1,0 +1,54 @@
+TITLE: Lab Results
+SOURCE_URL: https://www.webmd.com/a-to-z-guides/lab-test-results
+
+If youâre waiting for lab test results to come back or youâre trying to figure out what they mean, the process and all those medical terms and numbers can be confusing.
+There are thousands of lab tests, and their results can mean different things. But a few general guidelines can help shed some light.
+How do doctors use lab tests?
+Nobody likes to get poked with a needle or pee in a cup. But lab tests are important tools, and doctors use them in a few different ways:
+To check on how youâre doing generally, like cholesterol or blood sugar tests, when you have a physical
+To answer a specific question, like âDo you have strep throat ?â
+To track an ongoing condition or see how treatment is working
+How long does it take to get results?
+That depends on the test. Some can be done right in the office or a nearby lab, so you may have the results that day or the next. Other tests may take days or weeks, especially if they have to be sent to a specific kind of lab.
+Before you leave your doctorâs office, ask when youâll know the results. And ask the office staff to let you know when theyâre in. (Some offices might not call if you donât request it, especially if the results are in the normal range. Some offices also have options to allow access to your lab results on patient portals).
+What do my results mean?
+Here are a few things to look for:
+Positive vs. Negative. Some lab tests answer yes-or-no questions like whether youâre pregnant or have certain kinds of infections. These results are usually written as âpositiveâ or ânegative.â In this case, positive doesnât necessarily mean âgoodâ and negative doesnât necessarily mean âbad.â Instead:
+Positive: The lab found whatever your doctor was testing for. So if you had a test for strep throat, testing positive means you do have strep throat.
+Negative: The lab didnât find whatever you were tested for. A negative result for strep throat means that the lab didnât find any strep bacteria in the sample, so you probably donât have it.
+Sometimes, the result might be âinconclusive.â That means the lab doesnât have a clear yes or no answer based on your sample. Your doctor may want you to do the test again or have another kind of test.
+Reference Ranges. A lot of lab test results donât give clear answers. Instead, theyâre shown as a number -- like your cholesterol levels .
+These numbers donât mean anything on their own, so you have to see how yours compare to a healthy range called your âreference rangeâ or âreference value.â Youâll see this range on the lab test results.
+Are lab test results always right?
+While they do have to meet very high standards, they can be wrong sometimes. For example, you might get a false positive (the results say you have the condition you were tested for, but you really donât) or a false negative (the results say you donât have a condition, but you really do).
+Lots of things can affect certain lab test results, like:
+Fasting vs nonfasting
+Being well hydrated vs dehydrated
+Intense physical activity
+Some foods (like avocados , walnuts, and licorice)
+Moderate to severe s unburn
+Some medications or drugs
+When you get your results, ask your doctor how accurate the test is. If your doctor thinks your results may not be right, they may recommend that you do the test again or take a different test.
+What if my lab results arenât ânormalâ?
+Itâs easy to be concerned if you see words like âabnormalâ on your results. But thatâs not all that unusual. For example, if your results are just outside the reference range, it may not necessarily be a problem.
+If youâre worried about any of your results or have any questions, call your doctorâs office. You can talk to a nurse or schedule an appointment with your doctor to talk about them. They can help you understand what your results mean for you.
+Always keep a copy of your results. This can be useful in case you switch doctors, need to show them to a specialist, or just want to look at them again later.
+Remind your doctor if you take medications or have a health condition that can affect your results. That should be in your record, but itâs still a good idea to mention it.
+Be honest if you didnât follow the instructions. With some lab tests, youâre supposed to fast (not eat), or not do certain activities, eat certain foods, or take certain drugs. If you forget and mess up, donât worry -- just tell your doctor before you do the test. Itâs not a big deal to reschedule, and itâs a waste of time to get the test if the results wonât be right.
+Make sure your doctor always uses the same lab to do your tests if possible. It can be hard to compare results from different labs because they may approach the test differently. For example, one lab might have different ranges for ânormalâ and âabnormalâ than another.
+Ask your doctor questions about your results like:
+Why did I need this test?
+What exactly does this test result mean?
+How accurate is this test?
+When will I need to do this test again?
+Based on my results, do I need treatment or other tests?
+Add WebMD as a Preferred Source to see more of our trusted content across Google Search, AI Overviews, and AI Mode
+National Center for Policy Analysis: âPatients Get Direct Access to Lab Tests.â
+FDA: âTests Used In Clinical Care.â
+HealthResearchFunding.org: âKaiser Permanente Blood Test Results Explained.â
+Healthy Women: âYou Have a Right to Your Lab Results: New Rules Provide Direct Access.â
+American Association for Clinical Chemistryâs Lab Tests Online: âReference Ranges and What They Mean,â âStrep Throat Test,â âDeciphering Your Lab Report,â âTest Preparation: Your Role,â âMaking Informed Decisions for Better Health.â
+U.S. Department of Veterans Affairs: âHIV/AIDS: Frequently Asked Questions.â
+National Cancer Institute: âUnderstanding Laboratory Tests.â
+Dana-Farber Cancer Institute: âWhat Are False-Positive Test Results, and What Causes Them?â
+ASCOâs CancerNet: â3 Steps to Building a Personal Medical Record.â

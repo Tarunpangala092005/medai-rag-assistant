@@ -1,0 +1,153 @@
+TITLE: Torch Infection
+SOURCE_URL: https://www.webmd.com/children/what-is-torch-syndrome
+
+What Does TORCH Stand For?
+Can TORCH Infections Get Passed to Babies?
+Types of TORCH Infections
+TORCH Infections Screening
+Treatment for TORCH Infections
+Complications of TORCH Infections
+FAQs About TORCH Infections
+What Does TORCH Stand For?
+The letters in TORCH stand for different types of infections:
+O ther agents (such as HIV, syphilis, varicella, and fifth disease)
+TORCH syndrome may sound like one medical condition. But it â s actually a group of different infections. They're caused by tiny germs like bacteria, viruses, or parasites. The germs (pathogens) can potentially cause serious problems for your unborn baby or newborn.Â
+Can TORCH Infections Get Passed to Babies?
+TORCH germs can infect you, your growing baby (fetus), or your newborn.Â
+âWhile it can be worrisome for patients who may be at risk for such infections, itâs important to remember that most maternal infections do not result in fetal infection,â says Elise Rosenthal, MD, a maternal-fetal medicine specialist in the Department of Obstetrics and Gynecology at New York University Grossman School of Medicine in New York.
+There are three ways babies can get TORCH infections:
+Through your placenta. Your baby can get germs from the placenta â an organ in your womb (uterus) which supplies nutrients and oxygen to your baby.
+At birth. The germs in your birth canal can sometimes infect your baby when they pass through it during birth.
+Breastfeeding (chestfeeding). Some germs can get in your breastmilk and infect your baby when they drink it.
+Your growing baby in your uterus canât fight off infections as well as an adult. Their immune systemÂ is still growing, too. If infected, the germs can cause some organs to form abnormally. What the infection is and how mature your baby is can affect your baby's symptoms.
+Types of TORCH Infections
+Some types of TORCH infections are more common in certain parts of the world. It can depend on things such as your climate, where you live, or your environment. Here are some common ones:
+Toxoplasmosis is anÂ infection caused by a parasite calledÂ Toxoplasma gondii . It can get into your body through yourÂ mouth .Â
+The parasite can get in the soil, water, or on produce (veggies). You can get it from undercooked meat or shellfish, too. It can also infect you from unpasteurized raw goat milk or cat feces (poop).Â
+A review reports that infection is rare, occurring in only 0.2 out of every 1,000 pregnancies in the U.S.
+The other infectious agents typically include:
+HIV. Itâs very rare in children younger than 13. During 2018, only 65 children had it in the U.S. If you have HIV , your doctor will test your viral load. That's the number of viruses in your blood.Â
+If itâs less than 1,000 copies per milliliter (mL), your babyâs infection risk is very low. After your baby is born, HIV might not show up for more than six months.Â
+With treatment, your babyâs risk for HIV is less than 1% in the U.S. Your doctor can discuss your risk of chestfeeding, too. A higher viral load can mean a higher risk.
+Fifth disease. It was the fifth infection-causing germ on a list â so parvovirus B19 is called the fifth disease . Because most adults have had it, infection rarely happens in babies. And it only happens in about 1 out of every 400 pregnancies.
+Syphilis . ItâsÂ a sexually transmitted disease ( STD ) caused by the bacteriaÂ Treponema pallidum. It can cause serious problems as your baby grows. But treatment can help improve you and your babyâs health.
+Varicella. Varicella zoster virus causes chickenpox . Because many adults have had it, babies usually don't get infected.Â
+Rarely, it can causeÂ congenital varicella syndrome if youâre infected less than 27 weeks into pregnancy. About 0.4 to 2 out of every 100 babies get it.
+Neonatal varicella can cause life-threatening problems. It happens to 7 out of every 100 babies. But treatments can help you and your baby get better.
+It's called German measles, but itâs actually an upper respiratory virus. If youâre infected before 12 weeks of pregnancy, your baby can have life-threatening problems. In fact, rubella causes most problems during the first three months of your baby's growth in your womb.Â
+But infection is very rare. Less than 10 cases happen in the U.S. each year. Thatâs because most people get the measles-mumps-rubella (MMR) vaccine . And fewer than five babies a year are born withÂ congenital rubella syndrome.Â
+The cytomegalovirus ( CMV ) spreads through your saliva and urine, especially in children. It also spreads through sexual contact, breast milk, or organ transplants.Â
+CMV is the most common TORCH infection. More than half of U.S. adults have been infected. It can cause congenital CMV in babies.
+Herpes simplex virus (HSV) is a common, lifelong STD. It's caused by two different types of viruses:
+HSV-1 can causeÂ blisters around yourÂ mouth but can also affect your genitals.Â
+HSV-2 can causeÂ oral herpes andÂ blisters or open sores on your genitals orÂ anus (genital herpes).
+About 20 to 25 in every 100 pregnancies have genital herpes. But the risk of your baby getting neonatal herpes is very low. Your babyâs risk is highest if you:Â
+Get your first outbreak when you're pregnant.
+Get your first outbreak when you're pregnant.
+Have an outbreak during or right after delivery.
+Have an outbreak during or right after delivery.
+TORCH Infections Screening
+Screening for TORCH infections can depend on your risk, where you live, and the type of infection.
+Toxoplasmosis screening. Itâs not a routine screening test in the U.S. because your infection risk is very low. If youâre around cats or at risk, your doctor may do a blood test. A positive result for IgG and IgM or IgA can mean you may have it.
+Your immune system makes immunoglobulins (Ig)Â grouped as A, G, and M. These antibodies help fight off toxoplasma infection . Your doctor will likely repeat your test, checking for rising antibody levels. They may do a PCR test to look for toxoplasma DNA, too.
+Screening for other agents . Youâll get a blood test forÂ HIV Â and syphilis . If youâre at higher risk, your doctor may repeat your HIV screen before 36 weeks of pregnancy.
+And your doctor will repeat your syphilis testing at 28 weeks of pregnancy and at delivery if you're at risk. Youâll get one of two tests. Your doctor may use a non-treponemal test. It checks for cell damage caused by syphilis.Â
+Your doctor may also do a treponemal test. It looks for Treponema pallidum antibodies. A positive treponemal test means theyâll repeat it before deciding on treatment.
+Routine screening isnât suggested forÂ parvovirus B19 Â or varicella zoster virus . But if you show signs of fifth disease, youâll get a blood test. If you get infected or your baby has neonatal varicella, the test tells your doctor if the treatment can work.
+Rubella screening. Â Youâll likely get a blood test if youâre infected or to confirm congenital rubella syndrome. Although routine screening isnât done because most people are immune.
+CMV screening. If you have symptoms, youâll get a blood test for CMV. But your doctor tests your baby's urine and saliva within the first 2 to 3 weeks after birth, if needed.
+Herpes screening. Â Your doctor will monitor your pregnancy if you have herpes. Theyâll check you and ask about outbreaks closer to delivery. Because you had herpes, your antibodies pass through the placenta to protect your baby from infection.Â
+Other tests. Your doctor may order more testing for you and your baby, including:
+Viral cultures test your fluid or tissue for viruses (such as saliva, mucus, blood, urine, amniotic fluid, or fluid from an infected sore).
+PCR tests check your fluid for viral DNA or RNA.
+Imaging scans like ultrasound, CT, or MRI may be used to diagnose problems with your unborn baby.
+Treatment for TORCH Infections
+Your TORCH treatment can depend on the type of germ making you sick. It also matters how serious your symptoms are and when you got sick. Depending on your health, you might need medication like antibiotics, antiparasitics, or antivirals.
+Some TORCH infections have no specific treatments. You may need to rest and drink plenty of fluids until you get better. (Photo credit: Kjetil Kolbjornsrud/Dreamstime)
+Sometimes, your doctor will just track your healing progress. Your baby may need medicine. After birth, your baby may need care in the neonatal intensive care unit (NICU). Ask your doctor if you can safely chestfeed without passing on the infection.
+Toxoplasmosis treatment. Most babies born with toxoplasmosis have no symptoms. But your doctor will likely give them an antiparasitic medicine to kill the parasite. Your babyâs doctor may use pyrimethamine plus sulfadiazine along with folinic acid.
+Treatments for other agents. If you haveÂ HIV and are pregnant or planning to get pregnant, antiretroviral therapy (ART) can help. It also lowers your baby's infection risk.Â
+Babies born with HIV can get ART, too. If you stay on ART and give your baby treatment for 2 to 6 weeks after birth, their risk for HIV is 1 in 100.
+Among those infected withÂ parvovirus B19 during pregnancy, only 5 in 100 babies experience problems. Your doctor will watch your baby for anemia (low blood count) and provide treatment.Â
+If youâre pregnant and test positive for Â syphilis , your doctor can giveÂ you antibiotics . Benzathine penicillin G can also help prevent syphilis from infecting your baby.
+If you getÂ chickenpox , youâll likely get antiviral medicine. It may help make the problems milder for your unborn baby. Treatment with varicella-zoster immune globulin (VariZIG) can help prevent neonatal varicella.
+Rubella treatment. Although thereâs no specific cure for rubella, your doctor will monitor you closely. You or your baby may get serious symptoms, like anemia (low blood count), requiring treatment.
+CMV treatment. Antiviral medicines, such as valganciclovir, can treat babies. Some studies say it can help your baby's hearing and growth problems.
+Herpes treatment. If infected after 28 weeks of pregnancy, your doctor may give you an antiviral. But if your baby has neonatal herpes, theyâll likely get antiviral medicine after theyâre born.
+You can chestfeed while your baby gets it â unless you have herpes on your nipples. Talk to your doctor about whatâs best.
+Complications of TORCH Infections
+Serious problems can happen from TORCH infections as your baby grows in the womb. These germs can harm your babyâs growth pattern.Â
+âThe timing of infection during pregnancy plays a major role in the severity of complications,â says Rosenthal. Some infections can cause fetal organ problems during key stages of growth. But many are preventable or treatable.
+Â âEven when [infection] occurs, not all fetuses develop complications,â says Rosenthal "And not all babies have problems."
+Toxoplasmosis complications. Â If you get toxoplasmosis during pregnancy, your miscarriage risk is 1.3% to 1.6%. Here are a few ways to lower your risk:
+Cook your meat to an internal temperature of 152 F.
+Donât eat raw shellfish.
+Wash your hands or produce after touching soil.
+Avoid cat litter and feces (poop).
+Avoid travel to places with higher rates of infection.
+Donât drink unfiltered water (like lakes or streams).
+Complications caused by other agents. Â Without treatment, almost half the babies withÂ HIV can die before 2 years of age.Â When infected, HIV can cause delayed growth,Â pneumonia , orÂ swollen lymph nodes and belly ( abdomen ).Â
+But if you and your baby take ART medicine, you can lower your risk of infection to less than 1%. And you and your baby can get better.
+Syphilis may not cause any symptoms in your baby at first. But congenital syphilis has increased in recent years.Â
+About 1 out of every 1,300 babies get it. They can get bone issues,Â anemia ,Â meningitis ,Â skin rashes , or nerve problems. Some babies have blindness orÂ deafness , too.Â
+Almost half of unborn babies with syphilis can be lost (miscarriage), stillborn, or die shortly after birth.Â
+Here are a few ways to lower your syphilis risk:
+Stay in a long-term relationship with one partner, both testing negative for syphilis.
+Before pregnancy, get tested and treated for syphilis, if needed.
+Use condoms every time you have sex.
+Fifth disease can cause seriousÂ anemia (low blood count) in your baby. Less than 5% of the time, parvovirus B19 can cause miscarriage.Â
+To prevent infection, practice good hygiene:Â
+Cover your mouth when you sneeze or cough
+Cover your mouth when you sneeze or cough
+Clean frequently touched surfaces in your house
+Clean frequently touched surfaces in your house
+Varicella zoster virus is rare. Babies with congenital varicella can have:
+Scarring on their skin
+Scarring on their skin
+Neonatal varicella can cause life-threatening symptoms, such as pneumonia, seizures, and lifelong problems.
+Here are some ways to prevent infection:
+At least a month beforeÂ getting pregnant , get vaccinated â if youâve never had it.
+If you think youâve been exposed or have it, tell your doctor right away.
+Rubella complications. During pregnancy, infection can cause loss (miscarriage), stillbirth, or a low birth weight. Rarely, congenital rubella syndrome can cause life-threatening heart, vision, brain, liver, spleen, or bone marrow problems. Only about 15 babies had it between 2005 to 2018.
+Although there isnât a cure, you can prevent infection with theÂ MMR vaccine .
+CMV complications. Of the 1 in 200 babies born with congenital CMV, only 1 in 5 will get long-term symptoms. Serious symptoms can include:Â
+Liver and spleen problems
+Liver and spleen problems
+Although thereâs no vaccine, you can lower your risk. Avoid contact with saliva (spit) and urine (pee) from babies and children. Donât share food, utensils, or cups with them. And wash your hands each time you change diapers, too.
+Herpes complications. Neonatal herpes can rarely cause pregnancy loss, skin, bone, eye, and brain problems. But less than 0.1% of babies get it in the U.S. Your babyâs risk for infection is 30% to 50% at birth if youâre infected after 28 weeks.Â
+If you think youâve been exposed, tell your doctor right away. But if you have it or get infected before 28 weeks, your babyâs risk is very low, less than 1%. To lower your babyâs risk, take these steps:
+Tell your doctor about your herpes or signs of an outbreak â tingling, itching, or pain.
+Discuss having a C-section.
+Ask about not breaking your bag of waters, using a fetal scalp monitor, vacuum, or forceps.
+If your partner has herpes, avoid oral, vaginal, or anal sex after 28 weeks.
+âBut of course, the best treatment is prevention,â says Rosenthal. âPrevention strategies â such as vaccination, hygiene measures, and prenatal screening â remain some of our best tools in reducing the impact of these infections on developing fetuses.â
+Toxoplasmosis,Â other agents,Â rubella,Â cytomegalovirus, andÂ herpes simplex (TORCH) infections can cause serious or life-threatening problems for you and your unborn baby. The best treatment is prevention for you and your unborn baby. Talk to your doctor about vaccination, hygiene, and prenatal screening.
+FAQs About TORCH Infections
+How common are TORCH infections?
+TORCH infections cause 2% to 3% of medical problems that babies have at birth (congenital).
+Can TORCH infection cause a miscarriage?
+Sometimes, TORCH infections can cause premature birth, miscarriage, or stillbirth. It depends on the germ, when you get infected, and how early you get treated.
+What is TORCH infection IgG positive?
+IgG refers to immunoglobulin G, a type of antibody your immune system makes to fight off germs. Your immune system makes the most of this type to protect you from infection. And your IgG levels rise after being vaccinated, too.
+A positive IgG blood test means youâre immune to a certain type of germ (virus, bacteria, or parasite). Your doctor may also repeat the test. If it shows rising IgG levels, you may have been recently infected.
+Add WebMD as a Preferred Source to see more of our trusted content across Google Search, AI Overviews, and AI Mode
+Photo credit: Kjetil Kolbjornsrud/Dreamstime
+Elise Rosenthal, MD, maternal-fetal medicine specialist, clinical assistant professor, Department of Obstetrics and Gynecology, New York University Grossman Medical School, New York, NY.
+National Organization for Rare Disorders: â TORCH Syndrome.â
+HIV.gov:Â âPreventing Perinatal Transmission of HIV.â
+CDC:Â âAbout Parvovirus B19,â Â âCytomegalovirus (CMV) and Congenital CMV Infection,â Â âParvovirus B19 and Pregnancy,â Â âAbout Cytomegaly Virus,â Â âEffects of HIV, Viral Hepatitis and STIs on Pregnancy and Infants,â Â âClinical Overview of Rubella,â Â âPregnancy and Rubella,â Â âAbout Genital Herpes,â Â âGenital Herpes,â Â âLaboratory Testing for Varicella-Zoster Virus,â â Syphilis During Pregnancy. â
+National CMV Foundation:Â âCMV Prevention and Healthy Pregnancy Tips.â
+World Health Organization:Â âHerpes simplex virus.â
+American Sexual Health Association:Â âHerpes & Pregnancy,â Â âHerpes and Pregnancy.â
+American Pregnancy Association:Â âFifth Disease and Pregnancy.â
+Cleveland Clinic: â TORCH Infections ,âÂ âHIV Viral Load.â
+Nemours KidsHealth: â Blood Test: Immunoglobulins (IgA, IgG, IgM). â
+Nature :Â âInfections at the maternalâfetal interface: an overview of pathogenesis and defence.â
+HIV Info; NIH:Â âHIV and Specific Populations.â
+Mayo:Â âPlacenta: How it works, what's normal,â Â âParvovirus Infection,â Â âWhat are the risks related to chickenpox and pregnancy?â
+UpToDate:Â âPatient education: HIV and pregnancy (Beyond the Basics).â
+American Society for Microbiology :Â âRevisiting the Great Imitator: The Origin and History of Syphilis.â
+March of Dimes:Â âRubella and Pregnancy.â
+NHS:Â âNeonatal Herpes (herpes in a baby).â
+Pathology Tests Explained:Â âTORCH panel.â
+New England Journal of Medicine : â Syphilis Complicating Pregnancy and Congenital Syphilis. â

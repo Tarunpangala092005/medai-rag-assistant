@@ -1,0 +1,8 @@
+TITLE: Chronic Bronchitis
+SOURCE_URL: https://www.mayoclinic.org/diseases-conditions/bronchitis/symptoms-causes/syc-20355566
+
+Chronic bronchitis is a persistent inflammation of the airways in the lungs, defined clinically as a productive cough lasting at least three months in two consecutive years. It is a form of chronic obstructive pulmonary disease (COPD) and is most commonly caused by long-term smoking or exposure to airway irritants.
+
+Symptoms include a chronic productive cough with mucus, wheezing, shortness of breath that worsens with activity, chest tightness, and frequent respiratory infections. Weight loss and fatigue can occur in more advanced disease.
+
+Management includes smoking cessation, bronchodilator inhalers, inhaled steroids for flare-ups, pulmonary rehabilitation, and vaccination against flu and pneumonia. Anyone with unexplained weight loss, chest pain, or worsening cough over months should see a pulmonologist for evaluation, including a chest X-ray and lung function tests.

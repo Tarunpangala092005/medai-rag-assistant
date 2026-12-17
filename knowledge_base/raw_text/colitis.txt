@@ -1,0 +1,81 @@
+TITLE: Colitis
+SOURCE_URL: https://www.webmd.com/ibd-crohns-disease/ulcerative-colitis/digestive-diseases-ulcerative-colitis-treatment
+
+How Is Ulcerative Colitis Treated?
+Medications for Ulcerative Colitis
+Ulcerative Colitis Diet
+Ulcerative Colitis Surgery
+Alternative Treatments for Ulcerative Colitis
+When Should I Call My Doctor About Ulcerative Colitis?
+How Is Ulcerative Colitis Treated?
+Treatment for ulcerative colitis can include medicines, changes in diet, or surgery. These UC treatments won't cure ulcerative colitis unless you have surgery that removes the colon and rectum, which is considered curative, but they can help ease your symptoms.
+It's important to get treated for ulcerative colitis as soon as you start having symptoms. If you have severe diarrhea and bleeding, you might need to go to the hospital to prevent or treat dehydration, reduce your symptoms, and make sure you're getting the right nutrition. (Photo Credit: Moment/Getty Images)
+Medications for Ulcerative Colitis
+Your doctor may prescribe several types of medication to control inflammation and treat ulcerative colitis. The right treatment depends on the severity of your symptoms and how you respond to other medications.
+5-aminosalicylic acid (5-ASA)
+Balsalazide, mesalamine , olsalazine, and sulfasalazine can treat mild to moderate UC and help you maintain remission. Depending on the medication, you may take it as a pill, suppository, or enema. Tell your doctor if you have a sulfa allergy. They may recommend a 5-ASA that doesnât contain sulfa.
+Corticosteroids may help control moderate to severe symptoms when 5-ASAs donât work. Because long-term use can cause serious side effects, your doctor will generally prescribe them for a short period to bring UC into remission.
+If other treatments donât help, your doctor may prescribe an immunosuppressant such as azathioprine (Azasan, Imuran), 6-mercaptopurine (6-MP), cyclosporine , or tacrolimus (Astagraf XL, Envarsus XR, Prograf).
+Biologics target specific parts of your immune system that contribute to inflammation. Options for UC include:
+Adalimumab ( Humira ) and its biosimilars Golimumab (Simponi) Guselkumab (Tremfya) Infliximab (Remicade) and its biosimilars Mirikizumab (Omvoh) Risankizumab ( Skyrizi ) Ustekinumab (Stelara) Vedolizumab (Entyvio)
+Janus kinase (JAK) inhibitors
+Tofacitinib (Xeljanz) and upadacitinib ( Rinvoq ) are oral JAK inhibitors for moderately to severely active UC. These medications carry warnings about serious infections, heart-related problems, blood clots, and certain cancers. Discuss the risks with your doctor, and donât stop taking them without medical guidance.
+Side effects of upadacitinib include:
+Urinary tract infections
+Sphingosine 1-phosphate (S1P) receptor modulators
+Etrasimod (Velsipity) and ozanimod (Zeposia) are oral medications approved for adults with moderately to severely active UC.
+Ulcerative Colitis Diet
+While food doesn't appear to play a role in causing ulcerative colitis, certain foods may cause more symptoms when your disease is active. Your doctor may suggest the following diet changes depending on your symptoms:
+Avoid dairy. Dairy products such as milk, yogurt, cheese, and ice cream could make diarrhea, stomach pain, and gas worse. Try avoiding them to see if it helps.
+How quickly should someone expect their UC symptoms to respond to a new med?
+Different meds work at different speeds and may vary by person. Some medications can work as soon as 1-2 days into therapy, but this isnât the norm. Many may take a few weeks. Some may continue to build and have an ongoing response over time. We think about this when we are selecting medications.
+What are realistic remission rates with current treatments long term?
+Long-term remission rates for UC with current treatments typically range between 30-60% in real-world scenarios. But in clinical trials focused on inducing remission, the rates are lower, usually around 20-30%. Despite advancements in therapies, including biologics and small molecule drugs, many patients still have disease flare-ups or need to adjust or change their treatment plans.
+What non-drug self-care helped you avoid a hospital visit?
+The biggest thing was stopping early and listening to my body instead of pushing through symptoms. I focused on rest, staying hydrated with water and electrolytes, and using heat for pain relief. This was a real game-changer for me. I simplified my diet and cut back on stress. Slowing down before things became severe often kept me out of the hospital.
+Avoid fiber. High-fiber foods, such as raw fruits and vegetables and whole grains, are rich in nutrition but can worsen ulcerative colitis symptoms. Avoid nuts, seeds, corn, and popcorn. Instead, cook fruits and vegetables by steaming, baking, or grilling to see if it makes a difference.
+Eat smaller meals. Instead of three large meals, try eating five or six small meals a day. Make sure these meals are healthy and balanced rather than just snacking throughout the day.
+Choose drinksÂ carefully. Drink lots of water every day. Avoid alcohol, caffeine, andÂ carbonated drinks because they can add to your diarrhea and produce gas.
+Add vitamins and minerals. Certain vitamins and minerals can help to supplement nutrients lost due to UC or medicines you take to treat the condition. Your doctor may suggest adding foods or supplements with:
+Vitamins B12, D, A, E, and K
+Newer medications being studied include a group called sphingosine 1-phosphate receptor modulators.
+Ulcerative Colitis Surgery
+Some people get surgery to remove part or all of the colon. Your doctor may suggest this if your medicine isn't working, your symptoms get worse, or your ulcerative colitis leads to further serious health problems.
+When you have an operation to remove your entire colon, a surgeon can either do it through a large incision or use a minimally invasive approach with small cuts and cameras â which typically offer quicker recovery. The surgeon most often creates an opening, or stoma, in your belly wall. They attach a bag there and bring the tip of your lower small intestine through the opening. Waste passes through it and collects in a pouch attached to the stoma. You'd need to wear the pouch all the time.
+Before surgery, youâll undergo health screenings, follow a special diet, and receive counseling about the procedure, risks, and life with a possible ileostomy. After surgery, youâll stay in the hospital for a few days. Full recovery can take up to six weeks, and though complications are uncommon, itâs important to contact your doctor if you notice signs of infection or other concerning symptoms.
+In the long term, you may have changes to your bowel health, such as diarrhea, dehydration, gas, and constipation.
+Ileal pouch-anal anastomosis
+A newer surgery, known as a pelvic pouch or ileal pouch-anal anastomosis (IPAA), doesn't create a permanent opening. Instead, a surgeon removes your colon and rectum and uses your small intestine to form an internal pouch or reservoir that serves as a new rectum. This pouch is connected to the anus.
+There are three types of pouches: the J-pouch (the most common), the S-pouch, and the less common Kock pouch. Recovery involves a hospital stay of about a week, and you may need a temporary external pouch until healing occurs. While J-pouches and S-pouches enable normal waste storage and passage, K-pouches allow for controlled bowel emptying.
+Risks include pouchitis (inflammation), leakage, and other health problems. You should fully heal in about four to eight weeks and will need to watch for changes.
+Doctors perform a procedure called a continent ileostomy (Kock pouch) if you want your external pouch converted to an internal one or if you can't get the IPAA operation.
+In this procedure, there is a stoma but no bag. Your surgeon removes your colon and rectum and creates an internal reservoir from your small intestine. They make an opening in your belly wall and join the reservoir to your skin with a nipple valve. To drain the pouch, you insert a catheter through the valve into the internal reservoir.
+Recovery takes several weeks, and you'll need a catheter to empty the pouch. For the long term, you may have other health problems such as valve issues, pouchitis, or fistulas (abnormal passageways that form from inside your anus to the skin outside). However, many people have a better quality of life compared to those who use traditional ileostomy methods.
+Other techniques are also available. All surgeries carry some risks and further health problems. If your doctor has told you that you need surgery to treat ulcerative colitis , you may want to get a second opinion to make sure you get the best option for you.
+Alternative Treatments for Ulcerative Colitis
+You may consider these approaches in addition to what your doctor prescribes. But itâs important to talk to your medical team about them because some, such as supplements, can interfere with treatments from your doctor. Letâs take a look at a few:
+Stress and anxiety are well-known triggers for many people with ulcerative colitis, so it is not surprising that mind-body relaxation techniques could help. These techniques help nurture a healthy connection between your mind and body as well as between you and the outside world. In some cases, they encourage behavior changes in your everyday life. They may be worthwhile if only to lessen anxiety and depression linked to UC and improve quality of life. In addition, there is some evidence that yoga, meditation, and gut-centered hypnotherapy could help with some physical symptoms or UC flare-ups. Some of the techniques, such as cognitive behavioral therapy (a type of psychotherapy) and patient support groups, have been so successful that they have slowly become a part of mainstream treatment for IBD.
+Vitamins and supplements for ulcerative colitis
+Many people with ulcerative colitis may not absorb enough of some vitamins or minerals from food because of their disease. In these cases, your doctor may suggest taking certain supplements. Still, itâs important to speak with your doctor before you decide to take any on your own. Many of these substances can be unsafe, particularly if you have UC and youâre taking other medicines. Some people also take certain supplements in the belief that they help control UC symptoms. These might include:
+Fish oil. The omega-3 fatty acids found in fish, walnuts, flaxseed, and vegetable oils are good for your health. They lessen inflammation and help protect the heart, among other benefits. Some people with UC take omega-3 supplements in the form of fish oil capsules to lessen gut inflammation. Research has so far been unclear on whether this works. Too much fish oil may be bad for you and could be dangerous if you take it with blood thinners such as warfarin (Coumadin).
+Turmeric. This spice, commonly used in Indian and South Asian cooking, has a chemical called curcumin that may help lessen inflammation in some people. Some small studies show that it could help with UC flare-ups in capsule form, but scientists need to do more research to confirm these results. Also, many of the studies used very pure curcumin compounds that may not be available in retail brands. Curcumin can also have side effects such as bloating, nausea, and diarrhea. Also, it thins the blood and has not been tested for safety in pregnant women.
+Probiotics. These are âgoodâ bacteria found in many foods that add to the healthy balance of bacteria in your gut. In supplement form, some studies suggest they could help bring a UC flare-up to an end and keep it there, especially if you have a pouch (from J-pouch surgery) that is inflamed. Still, itâs important to take care. There is a wide variety of probiotic products on the market, and much more study is needed.
+The FDA doesn't regulate supplements, so claims on packaging may not be accurate. Thatâs yet another reason why itâs important to talk to your doctor before you start taking any supplements for your UC.
+When Should I Call My Doctor About Ulcerative Colitis?
+Call your doctor right away if you have:
+Heavy, persistent diarrhea
+Rectal bleeding with clots of blood in your stool
+Constant pain and a high fever
+Doctors treat ulcerative colitis with a combination of medicines, diet changes, and sometimes surgery. While medicines, such as 5-aminosalicylic acids, corticosteroids, immunosuppressants, and newer biologics, can help manage symptoms and lower inflammation, they donât cure the disease unless doctors surgically remove your colon and rectum.
+You and your doctor may consider surgery for severe UC cases or when medications fail. Diet changes may help ease symptoms during flare-ups, and complementary therapies, such as mind-body techniques and certain supplements, could offer relief. But itâs essential to talk to your doctor before trying new treatments or supplements to avoid possible further health problems.
+Add WebMD as a Preferred Source to see more of our trusted content across Google Search, AI Overviews, and AI Mode
+Gastroenterology and Hepatology : " The Use of Complementary and Alternative Medicine in Patients With Inflammatory Bowel Disease ."
+Journal of Crohn's and Colitis : " Targeting S1P in Inflammatory Bowel Disease: New Avenues for Modulating Intestinal Leukocyte Migration ."
+National Institutes of Health, National Library of Medicine (DailyMed): â Label: RINVOQ- upadacitinib tablet, extended release .âÂ
+NIH Office of Dietary Supplements: " Omega-3 Fatty Acids ."
+FDA: " FDA approves Inflectra, a biosimilar to Remicade ," " FDA requires warnings about increased risk of serious heart-related events, cancer, blood clots, and death for JAK inhibitors that treat certain chronic inflammatory conditions ."
+Crohn's & Colitis Foundation of America: " What is Complementary Medicine? " " What are Crohn's & Colitis? " " Surgery for Crohn's Disease ," " Vitamin and Mineral Supplementation ."
+National Genome Research Institute: " Antibody ."
+UCLA Health: " Side effects of colectomy call for a multipronged response ."
+Cleveland Clinic: " Kock Pouch ," " Ileal Pouches ," " Colectomy (Bowel Resection Surgery) ."Â
+Mayo Clinic: " Ulcerative colitis flare-ups: 5 tips to manage them ."

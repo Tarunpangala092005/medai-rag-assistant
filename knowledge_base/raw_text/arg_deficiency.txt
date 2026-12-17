@@ -1,0 +1,51 @@
+TITLE: ARG Deficiency
+SOURCE_URL: https://www.webmd.com/children/urea-cycle-disorders
+
+Urea cycle disorders (UCDs) are a group of diseases. They make it hard for your childâs body to remove waste products as they digestÂ proteins. They are inherited diseases -- you pass them down to your child.
+In most cases, you can manage them with diet and medications .
+When your baby eats protein , their body breaks it down into amino acids and uses what they need. What they donât need is further broken down into waste products that their body removes.
+This happens in a process called the urea cycle. Your babyâs liver makes things called enzymes that turn waste nitrogen into urea. The urea leaves their body in their urine .
+If your child has a urea cycle disorder, their liver canât make one of the enzymes the cycle needs. When their body canât remove nitrogen, ammonia forms and collects in their blood . Itâs toxic and can cause brain damage or put them in a coma . It can even be fatal if you donât treat it quickly.
+UCDs affect about 1 in 35,000 newborns.
+There are eight types. Theyâre named after whatâs missing from the urea cycle. Youâll also hear doctors call them by their initials:
+ARG1 deficiency -- Arginase
+ASL deficiency -- Argininosuccinate lyase
+ASS1 deficiency -- Argininosuccinate synthase 1
+Citrin deficiency -- Citrin
+CPSI deficiency -- Carbamoyl phosphate synthetase I
+NAGS deficiency -- N-acetylglutamate synthase
+ORNT1 deficiency -- Ornithine translocase
+OTC deficiency -- Ornithine transcarbamylase
+Parents pass these diseases down to their children through defective genes. We all inherit two copies of our genes, one from each parent. With most UCDs, you must get a defective gene from both parents to get the disease. The genes tell your childâs body how to break down protein.
+One UCD, called ornithine transcarbamylase (OTC) deficiency, is what doctors call a sex-linked disorder. Mothers carry the gene on their X chromosome , and they mostly pass it to their sons.
+UCDs fall into two groups:
+Complete UCD: This means your baby has a severe or total lack of the enzyme. Youâll notice symptoms in the first couple of days:
+Problems with posture
+Fast breathing that becomes slow
+Partial UCD: Your baby can make some of the enzyme, but not as much as they need. You may not spot symptoms for months or even years.
+A buildup of ammonia (you may hear the doctor call it hyperammonemia) can happen from illness, injury, stress, or quick weight loss.
+Symptoms are usually less severe than in babies with complete UCD. They include:
+Avoiding foods high in protein or a dislike of meat
+Behavior problems, including hyperactivity
+Mental problems (confusion, delusions , hallucinations, psychosis )
+Most newborns in the U.S. are tested for ASS1 and ASL, but how well the tests work is different in each state. Many states test for arginase and citrin deficiencies. A handful also test for OTC and CPS1 deficiencies.
+If your baby starts to show symptoms after you get home, the doctor will do a physical exam . Theyâll ask about your family history and do tests. Theyâll look for ammonia in your childâs blood and amino acid in their blood and urine. The doctor can take a tiny piece of their liver through a process called biopsy . Theyâll test it for enzymes. Genetic tests will usually confirm the diagnosis.
+UCDs are life-threatening. Donât wait to get treatment.
+A team of health professionals will care for your child. They will first do these three treatments at the same time:
+Dialysis to remove ammonia from their blood
+Feeding them supplements of sugars, fats, and amino acids
+Medicines to remove extra nitrogen
+Long-term treatment can manage UCD symptoms. Your child will need frequent blood tests throughout their life to check ammonia levels. Stresses on their body -- like illness, injury, or surgery -- can cause their levels to rise. During those times, youâll need to give them extra calories so their bodies have plenty of fuel.
+Long-term treatment will include:
+A low-protein, high-calorie diet
+Medications to remove nitrogen
+Supplements of amino acids
+Drinking plenty of water
+A liver transplant can reverse the symptoms of a urea cycle disorder.
+Thereâs no cure for UCDs. Your childâs long-term health depends on which UCD they have, how severe it is, how early it was diagnosed, and how closely you follow the treatment plan.
+If your child doesnât follow the special diet or they have frequent stress -induced symptoms, repeated brain swelling can lead to irreversible brain damage. If theyâre diagnosed early and followÂ their diet, they can live a normal life.
+Add WebMD as a Preferred Source to see more of our trusted content across Google Search, AI Overviews, and AI Mode
+National Organization for Rare Disorders: âOrnithine Transcarbamylase Deficiency,â âUrea Cycle Disorders (UCD).â
+Cincinnati Childrenâs: âUrea Cycle Disorder (UCD).â
+Gene Reviews: âUrea Cycle Disorders Overview.â
+Summar, M. Molecular Genetics and Metabolism , September 2013.

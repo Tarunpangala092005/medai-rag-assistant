@@ -1,0 +1,74 @@
+TITLE: Coronavirus (COVID-19), Complicaitons
+SOURCE_URL: https://www.webmd.com/lung/coronavirus-complications
+
+Acute Respiratory Failure
+Acute Respiratory Distress Syndrome (ARDS)
+Disseminated Intravascular Coagulation
+Multisystem Inflammatory Syndrome in Children
+If you have COVID-19, your symptoms may be relatively mild and manageable at home. Thatâs true for most people. But if youâre older or have another illness such as diabetes or heart disease , youâre more at risk for the serious form of COVID-19 .
+Some people -- about 1 in 6 -- will have complications, including some that are life-threatening. Many of these complications may be caused by a condition known as cytokine release syndrome or a cytokine storm. This is when an infection triggers your immune system to flood your bloodstream with inflammatory proteins called cytokines. They can kill tissue and damage your organs, including your lungs, heart, and kidneys.
+COVID-19 complications may include the following.
+Acute Respiratory Failure
+When you have acute respiratory failure , your lungs might not pump enough oxygen into your blood or might not take enough carbon dioxide out. Both of these problems can happen at the same time.
+Acute respiratory failure has been the leading cause of death for those who have died of COVID-19.
+Some people with COVID-19 get severe pneumonia Â in both lungs. COVID-19 pneumonia is a serious illness that can be deadly. When you haveÂ pneumonia, the air sacs in your lungs become inflamed, making it harder to breathe.
+Images of very ill COVID-19 patientsâ lungs show them filled with fluid, pus, and cell debris. In those cases, patientsâ bodies werenât able to transfer oxygen to the blood to keep their systems working properly.
+Acute Respiratory Distress Syndrome (ARDS)
+Â Acute respiratory distress syndrome (ARDS) was one of the most common complications of COVID-19.
+With ARDS, the lungs are so severely damaged that fluid begins to leak into them. As a result, the body has trouble getting oxygen into the bloodstream. You may need mechanical help to breathe -- such as a ventilator -- until your lungs recover.
+Most seriously ill patients run the greatest risk of liver damage. It's unclear whether the virus harms the liver or if it happens for another reason, Â but besides the lungs, the liver usually suffers the biggest injuries from COVID-19.
+Acute liver injury and liver failure are life-threatening complications. (âAcuteâ means it happens suddenly.)
+Many hospitalized with COVID-19 have developed heart problems, including arrhythmias andÂ high levels of other cardiac ailments. But itâs not clear whether the virus itself affected patientsâ hearts, or if the damage happened simply because the illness caused such stress on their bodies overall.
+COVID-19 also may also cause cardiac problems, including myocarditis that can begin or last after someone has recovered fromÂ the disease.
+A secondary infection means that you get an infection unrelated to the first problem you had. In this case, it means someone with COVID-19 gets infected with something else.
+Sometimes, a person fighting off, Â­or recovering from, a virus gets infected by bacteria. Strep and staph are common culprits. This can be serious enough to raise the risk of death.
+This is not a common complication, but if it happens, itâs serious. If your kidneys stop working properly, doctors will start treatment to stop the damage. You might get dialysis (in which a machine filters your blood) until your kidneys get back to working normally. But sometimes, the damage doesnât heal and people get chronic kidney disease , which would need to be managed long-term.
+Sepsis happens when your bodyâs reaction to an infection misfires. The chemicals released into your bloodstream to battle the illness donât trigger the right response, and instead your organs are damaged. If the process isnât stopped, you can go into whatâs called septic shock. If your blood pressure drops too much, septic shock can be fatal.
+Disseminated Intravascular Coagulation
+When you have disseminated intravascular coagulation, or DIC, the bodyâs blood-clotting response doesnât work right. Abnormal clots form, which can lead to internal bleeding or organ failure.
+DIC was not uncommon in those who died of COVID.
+A condition called disseminated intravascular coagulation (DIC) causes your bodyâs blood-clotting response to work differently than it should. Unusual clots form, which can lead to internal bleeding or organ failure and death.
+Those hospitalized with COVID have been found to be more likely to develop clots than those hospitalized with the flu. Some were in patientsâ legs (deep vein thrombosis or DVT), lungs (pulmonary embolism or PE), or arteries.Â
+COVID-19-associated coagulopathy (CAC) is a life-threatening condition caused by the virus. Itâs marked by different protein levels in your blood than the ones caused by DIC.
+Multisystem Inflammatory Syndrome in Children
+A number of children and teens have been hospitalized with a condition called multisystem inflammatory syndrome in children (MIS-C) or pediatric multisystem inflammatory syndrome (PMIS) It is linked to COVID. Symptoms include fever, belly pain, vomiting, diarrhea, rash, headache, and confusion. Theyâre similar to those of toxic shock syndrome or Kawasaki disease, which causes inflamed blood vessels in children.
+Some people whoâve had COVID-19 develop a condition similar to chronic fatigue syndrome. They may have a brain fog, severe fatigue, pain, trouble thinking, or dizziness.
+This is an extremely rare condition, but itâs one COVID-19 researchers are watching. In rhabdomyolysis, your muscles break down and tissue dies. As cells fall apart, a protein called myoglobin floods your bloodstream. If your kidneys canât flush it out of your blood quickly enough, it can overwhelm them and cause death.
+Sign up for the latest coronavirus news.
+Add WebMD as a Preferred Source to see more of our trusted content across Google Search, AI Overviews, and AI Mode
+UpToDate: âCoronavirus disease 2019 (COVID-19): Management in adults,â âCoronavirus disease 2019 (COVID-19): Multisystem inflammatory syndrome in children.â
+TuftsNow: âHow the Body Battles COVID-19.â
+Cureus : âRhabdomyolysis as a Presentation of 2019 Novel Coronavirus Disease.â
+Thrombosis Research : âIncidence of thrombotic complications in critically ill ICU patients with COVID-19.â
+American Society of Hematology: âCOVID-19 and Coagulopathy: Frequently Asked Questions.â
+World Health Organization: âQ and A on coronavirus.â
+Morbidity and Mortality Weekly Report : âPersons Evaluated for 2019 Novel Coronavirus -- United States, January 2020,â Feb. 14, 2020.
+American Lung Association: âPneumonia.â
+Mount Sinai Health System: âPatients with COVID-19 Have Distinct Markings in Lungs, Study Finds.â
+Radiology : âChest CT Findings in Coronavirus Disease-19 (COVID-19): Relationship to Duration of Infection,â published online, Feb. 20, 2020.
+The Lancet , Jan. 24, 2020.
+American Lung Association: âLearn About ARDS.â
+Liver International : âLiver injury during highly pathogenic human coronavirus infections,â published online, March 14, 2020.
+Mayo Clinic: âAcute Liver Failure.â
+JAMA : âClinical Characteristics of 138 Hospitalized Patients With 2019 Novel Coronavirus-Infected Pneumonia in Wuhan, China,â published online, Feb. 7, 2020.
+JAMA : âCharacteristics and Outcomes of 21 Critically Ill Patients With COVID-19 in Washington State,â published online, March 19, 2020.
+European Heart Journal : âCoronaviruses and the cardiovascular system: acute and long-term implications,â published online, March 18, 2020.
+Travel Medicine and Infectious Disease : âClinical, laboratory and imaging features of COVID-19: A systematic review and meta-analysis,â published online, March 13, 2020.
+Frontiers in Microbiology , published online, June 23, 2017.
+National Heart, Lung, and Blood Institute: âRespiratory Failure.â
+Intensive Care Medicine : âClinical predictors of mortality due to COVID-19 based on an analysis of data of 150 patients from Wuhan, China,â published online, March 3, 2020.
+American Kidney Fund: âAcute Kidney Injury.â
+Mayo Clinic: âSepsis.â
+The Lancet : âClinical features of patients infected with 2019 novel coronavirus in Wuhan, China,â Feb. 15, 2020.
+National Heart, Lung, and Blood Institute: âDisseminated Intravascular Coagulation.â
+Journal of Thrombosis and Haemostasis , published online, Feb. 19, 2020.
+Emerging Infectious Diseases , published online, March 20, 2020.
+Cleveland Clinic: âRhabdomylosis.â
+KidsHealth/Nemours: âKawasaki Disease.â
+Medscape: âFauci to Medscape: âWeâre All In It Together and Weâre Gonna Get Through It.â â
+CDC: âMyalgic Encephalomyelitis/Chronic Fatigue Syndrome.â
+Coronavirus and Pneumonia
+Bilateral Interstitial Pneumonia
+COVID-19 and Bronchitis
+COVID-19 and Your Heart
+COVID-19 and POTS: What You Should Know
